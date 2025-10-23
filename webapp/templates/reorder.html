@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container py-5">
+	<div class="card shadow p-4 mb-4">
+		<h2 class="mb-3">Reorder Suggestions</h2>
+		<p class="text-muted">Get reorder suggestions to avoid stockouts and overstock.</p>
+		<table class="table table-striped">
+			<thead>
+				<tr><th>Product</th><th>Current Stock</th><th>Suggested Reorder</th></tr>
+			</thead>
+			<tbody>
+				<tr><td>Apples</td><td>20</td><td>30</td></tr>
+				<tr><td>Bananas</td><td>10</td><td>40</td></tr>
+				<tr><td>Oranges</td><td>5</td><td>50</td></tr>
+			</tbody>
+		</table>
+	</div>
+</div>
+{% endblock %}

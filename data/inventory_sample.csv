@@ -1,0 +1,252 @@
+
+product_id,product_name,stock_on_hand
+1001,Apple,120
+1002,Banana,110
+1003,Orange,90
+1004,Milk,200
+1005,Bread,150
+1006,Eggs,180
+1007,Chicken Breast,75
+1008,Ground Beef,60
+1009,Salmon Fillet,40
+1010,Butter,85
+1011,Cheddar Cheese,95
+1012,Yogurt,130
+1013,Spinach,70
+1014,Carrot,100
+1015,Potato,160
+1016,Tomato,140
+1017,Lettuce,80
+1018,Onion,120
+1019,Garlic,50
+1020,Strawberry,60
+1021,Blueberry,55
+1022,Grapes,90
+1023,Watermelon,30
+1024,Pineapple,25
+1025,Avocado,45
+1026,Almonds,70
+1027,Peanut Butter,60
+1028,Jam,50
+1029,Olive Oil,40
+1030,Canola Oil,35
+1031,Flour,100
+1032,Sugar,90
+1033,Rice,200
+1034,Pasta,180
+1035,Chicken Thigh,65
+1036,Pork Chop,55
+1037,Beef Steak,50
+1038,Turkey,40
+1039,Tofu,70
+1040,Black Beans,80
+1041,Chickpeas,75
+1042,Lentils,90
+1043,Cucumber,60
+1044,Broccoli,70
+1045,Cauliflower,65
+1046,Bell Pepper,80
+1047,Mushroom,55
+1048,Apple Juice,100
+1049,Orange Juice,110
+1050,Grape Juice,90
+1051,Cola,200
+1052,Lemonade,180
+1053,Green Tea,120
+1054,Black Tea,110
+1055,Coffee,150
+1056,Instant Coffee,130
+1057,Ice Cream,90
+1058,Chocolate Bar,200
+1059,Potato Chips,180
+1060,Pretzels,160
+1061,Popcorn,140
+1062,Crackers,120
+1063,Granola Bar,100
+1064,Trail Mix,80
+1065,Peanuts,60
+1066,Walnuts,50
+1067,Cashews,40
+1068,Sunflower Seeds,30
+1069,Pumpkin Seeds,25
+1070,Mayonnaise,45
+1071,Mustard,35
+1072,Ketchup,55
+1073,Hot Sauce,40
+1074,Soy Sauce,60
+1075,BBQ Sauce,50
+1076,Salad Dressing,70
+1077,Pickles,60
+1078,Relish,50
+1079,Maple Syrup,40
+1080,Honey,35
+1081,Jam (Strawberry),30
+1082,Jam (Raspberry),25
+1083,Jam (Blueberry),20
+1084,Butter (Salted),100
+1085,Butter (Unsalted),90
+1086,Milk (Skim),80
+1087,Milk (2%),70
+1088,Milk (Whole),60
+1089,Milk (Lactose-Free),50
+1090,Greek Yogurt,40
+1091,Swiss Cheese,30
+1092,Provolone Cheese,25
+1093,Mozzarella Cheese,20
+1094,Parmesan Cheese,15
+1095,Cheese Slices,10
+1096,Whipped Cream,5
+1097,Heavy Cream,8
+1098,Sour Cream,12
+1099,Cottage Cheese,18
+1100,Iceberg Lettuce,22
+1101,Romaine Lettuce,28
+1102,Spring Mix,32
+1103,Arugula,36
+1104,Radish,40
+1105,Beetroot,44
+1106,Turnip,48
+1107,Parsnip,52
+1108,Leek,56
+1109,Shallot,60
+1110,Green Onion,64
+1111,Chive,68
+1112,Herbs (Basil),72
+1113,Herbs (Parsley),76
+1114,Herbs (Cilantro),80
+1115,Herbs (Dill),84
+1116,Herbs (Rosemary),88
+1117,Herbs (Thyme),92
+1118,Herbs (Oregano),96
+1119,Herbs (Mint),100
+1120,Herbs (Sage),104
+1121,Herbs (Tarragon),108
+1122,Herbs (Chervil),112
+1123,Herbs (Marjoram),116
+1124,Herbs (Bay Leaf),120
+1125,Herbs (Lemongrass),124
+1126,Herbs (Fennel),128
+1127,Herbs (Lovage),132
+1128,Herbs (Sorrel),136
+1129,Herbs (Savory),140
+1130,Herbs (Borage),144
+1131,Herbs (Catnip),148
+1132,Herbs (Hyssop),152
+1133,Herbs (Angelica),156
+1134,Herbs (Chicory),160
+1135,Herbs (Cress),164
+1136,Herbs (Salsify),168
+1137,Herbs (Skirret),172
+1138,Herbs (Scorzonera),176
+1139,Herbs (Cardoon),180
+1140,Herbs (Samphire),184
+1141,Herbs (Sea Beet),188
+1142,Herbs (Good King Henry),192
+1143,Herbs (Mallow),196
+1144,Herbs (Purslane),200
+1145,Herbs (Ramp),204
+1146,Herbs (Sorrel),208
+1147,Herbs (Sweet Cicely),212
+1148,Herbs (Sweet Woodruff),216
+1149,Herbs (Tansy),220
+1150,Herbs (Winter Savory),224
+1151,Apple Pie,50
+1152,Cherry Pie,45
+1153,Pumpkin Pie,40
+1154,Blueberry Pie,35
+1155,Peach Pie,30
+1156,Chocolate Cake,25
+1157,Vanilla Cake,20
+1158,Carrot Cake,15
+1159,Red Velvet Cake,10
+1160,Cheesecake,5
+1161,Baguette,100
+1162,Brioche,90
+1163,Ciabatta,80
+1164,Focaccia,70
+1165,Pita Bread,60
+1166,Rye Bread,50
+1167,Sourdough,40
+1168,Whole Wheat Bread,30
+1169,Multigrain Bread,20
+1170,English Muffin,10
+1171,Crumpet,5
+1172,Bagel,8
+1173,Croissant,12
+1174,Danish,18
+1175,Donut,22
+1176,Muffin,28
+1177,Scone,32
+1178,Biscuit,36
+1179,Roll,40
+1180,Bun,44
+1181,Hot Dog Bun,48
+1182,Hamburger Bun,52
+1183,Milk Bun,56
+1184,Potato Bun,60
+1185,Onion Bun,64
+1186,Seeded Bun,68
+1187,Sub Roll,72
+1188,Hoagie Roll,76
+1189,Italian Roll,80
+1190,Portuguese Roll,84
+1191,Telera Roll,88
+1192,Bolillo,92
+1193,Pan de Agua,96
+1194,Pan Sobao,100
+1195,Pan Frances,104
+1196,Pan de Coco,108
+1197,Pan de Queso,112
+1198,Pan de Yuca,116
+1199,Pan de Bono,120
+1200,Pan de Elote,124
+1201,Pan Dulce,128
+1202,Pan de Muerto,132
+1203,Panettone,136
+1204,Colomba,140
+1205,Stollen,144
+1206,Panforte,148
+1207,Pan d'Oro,152
+1208,Pan di Spagna,156
+1209,Pan di Ramerino,160
+1210,Pan di Cena,164
+1211,Pan di Susa,168
+1212,Pan di Altamura,172
+1213,Pan di Matera,176
+1214,Pan di Segale,180
+1215,Pan di Grano,184
+1216,Pan di Mais,188
+1217,Pan di Farro,192
+1218,Pan di Kamut,196
+1219,Pan di Avena,200
+1220,Pan di Orzo,204
+1221,Pan di Riso,208
+1222,Pan di Miglio,212
+1223,Pan di Quinoa,216
+1224,Pan di Amaranto,220
+1225,Pan di Teff,224
+1226,Pan di Fonio,228
+1227,Pan di Sorgo,232
+1228,Pan di Spelta,236
+1229,Pan di Tritordeum,240
+1230,Pan di Einkorn,244
+1231,Pan di Emmer,248
+1232,Pan di Khorasan,252
+1233,Pan di Durum,256
+1234,Pan di Semola,260
+1235,Pan di Manitoba,264
+1236,Pan di Tumminia,268
+1237,Pan di Russello,272
+1238,Pan di Perciasacchi,276
+1239,Pan di Timilia,280
+1240,Pan di Maiorca,284
+1241,Pan di Saragolla,288
+1242,Pan di Cappelli,292
+1243,Pan di Senatore,296
+1244,Pan di Margherito,300
+1245,Pan di Gentilrosso,304
+1246,Pan di Verna,308
+1247,Pan di Frassineto,312
+1248,Pan di Solina,316
+1249,Pan di Jervicella,320
+1250,Pan di Garfagnana,324

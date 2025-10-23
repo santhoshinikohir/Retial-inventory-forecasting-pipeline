@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container py-5">
+	<div class="card shadow p-4 mb-4">
+		<h2 class="mb-3">Forecast</h2>
+		<p class="text-muted">See product demand predictions for smarter stocking.</p>
+		<canvas id="forecastChart" height="80"></canvas>
+	</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+	const ctx = document.getElementById('forecastChart');
+	if (ctx) {
+		new Chart(ctx, {
+			type: 'line',
+			data: {
+				labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+				datasets: [{
+					label: 'Forecasted Sales',
+					data: [120, 150, 170, 140, 180, 160, 200],
+					borderColor: '#4fd1c5',
+					backgroundColor: 'rgba(79,209,197,0.1)',
+					fill: true
+				}]
+			},
+			options: { responsive: true }
+		});
+	}
+});
+</script>
+{% endblock %}
